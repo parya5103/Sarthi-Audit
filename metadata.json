@@ -1,0 +1,6 @@
+{
+  "name": "Sarthi Auditor",
+  "description": "AI-driven Web3 Security Auditor. Audit URLs for vulnerabilities, token-gated by Sarthi (BSC), with on-chain proof of discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
